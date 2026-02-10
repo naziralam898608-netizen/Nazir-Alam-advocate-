@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nazir Alam | Advocate Kishanganj</title>
+
+<style>
+:root {
+    --primary-blue: #1a237e;
+    --secondary-blue: #3949ab;
+    --accent-orange: #ff9800;
+    --text-dark: #333;
+}
+
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+    color: var(--text-dark);
+}
+
+/* HEADER */
+header {
+    background: linear-gradient(135deg, var(--primary-blue), var(--secondary-blue));
+    color: white;
+    padding: 40px 20px 80px;
+    text-align: center;
+    position: relative;
+}
+
+/* IMAGE */
+.profile-square {
+    position: absolute;
+    top: 50px;
+    left: 50px;
+    width: 90px;
+    height: 100px;
+    border-radius: 12px;
+    background: #fff;
+    padding: 6px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.35);
+}
+
+.profile-square img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    border-radius: 8px;
+}
+
+/* Language Button */
+.lang-btn {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    background: var(--accent-orange);
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 30px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+/* CONTENT */
+.container {
+    max-width: 1100px;
+    margin: -40px auto 40px;
+    padding: 0 20px;
+}
+
+.section {
+    background: white;
+    padding: 30px;
+    margin-bottom: 30px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+}
+
+.section h2 {
+    color: var(--primary-blue);
+    border-left: 6px solid var(--accent-orange);
+    padding-left: 15px;
+}
+
+/* Cards */
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    padding: 25px;
+    text-align: center;
+    border-radius: 12px;
+    border: 1px solid #eee;
+}
+
+.card span {
+    font-size: 42px;
+}
+
+/* Contact */
+.contact-box {
+    background: linear-gradient(135deg, #ff9800, #f57c00);
+    color: white;
+    text-align: center;
+}
+
+.phone-links a {
+    display: block;
+    color: white;
+    font-size: 1.3rem;
+    text-decoration: none;
+    margin: 10px 0;
+}
+
+/* Footer */
+footer {
+    background: var(--primary-blue);
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <button class="lang-btn" onclick="toggleLanguage()" id="langBtn">हिंदी</button>
+
+    <div class="profile-square">
+        <img src="advocate.jpg" alt="Nazir Alam Advocate">
+    </div>
+
+    <h1 id="name">Nazir Alam</h1>
+    <p id="title">Advocate, District Bar Association (D.B.A)</p>
+    <p id="location">Kishanganj, Bihar</p>
+</header>
+
+<div class="container">
+
+<section class="section">
+<h2 id="aboutTitle">About the Advocate</h2>
+<p id="aboutText">
+Nazir Alam is a senior and experienced Advocate practicing at the District Bar Association (D.B.A), Kishanganj.
+        With more than 35 years of legal experience and strong academic qualifications (M.A., LL.B.),
+        he provides ethical, professional, and result-oriented legal services.,
+</p>
+</section>
+
+<section class="section">
+<h2 id="caseTitle">Areas of Practice</h2>
+
+<div class="cards">
+<div class="card"><span>💍</span><h3 id="c1">Court Marriage</h3><p id="c1d">Legal assistance for court marriage.</p></div>
+<div class="card"><span>⚖️</span><h3 id="c2">Dowry Case</h3><p id="c2d">Dowry related legal cases.</p></div>
+<div class="card"><span>👨‍👩‍👧</span><h3 id="c3">Family Matters</h3><p id="c3d">Divorce and family disputes.</p></div>
+<div class="card"><span>📄</span><h3 id="c4">Documentation</h3><p id="c4d">Affidavits & legal documents.</p></div>
+<div class="card"><span>🏠</span><h3 id="c5">Property Law</h3><p id="c5d">Land and property disputes.</p></div>
+<div class="card"><span>🚔</span><h3 id="c6">Criminal Defense</h3><p id="c6d">Bail & criminal cases.</p></div>
+</div>
+</section>
+
+<section class="section contact-box">
+<h2>Contact</h2>
+<div class="phone-links">
+<a href="tel:9472243128">📞 9472243128</a>
+<a href="tel:8986084807">📞 8986084807</a>
+<a href="tel:8987040896">📞 8987040896</a>
+</div>
+<p>🏠 Ruidhasa Khanqua, Kishanganj, Bihar</p>
+</<!-- GOOGLE MAP -->
+<div class="map-box">
+<iframe 
+src="https://www.google.com/maps?q=Kishanganj,Bihar&output=embed"
+loading="lazy"
+referrerpolicy="no-referrer-when-downgrade">
+</iframe>
+</div>
+
+</section>
+
+</div>
+
+<footer>
+© 2026 Nazir Alam | Advocate | Kishanganj, Bihar
+</footer>
+
+</body>
+</html>
+
+<script>
+let lang = "en";
+const data = {
+en:{
+langBtn:"हिंदी",name:"Nazir Alam",title:"Advocate, District Bar Association (D.B.A)",
+location:"Kishanganj, Bihar",aboutTitle:"About the Advocate",
+aboutText:"Nazir Alam is a senior and experienced Advocate practicing at the District Bar Association (D.B.A), Kishanganj.
+        With more than 35 years of legal experience and strong academic qualifications (M.A., LL.B.),
+        he provides ethical, professional, and result-oriented legal services.,
+caseTitle:"Areas of Practice",
+c1:"Court Marriage",c1d:"Legal assistance for court marriage.",
+c2:"Dowry Case",c2d:"Dowry related legal cases.",
+c3:"Family Matters",c3d:"Divorce and family disputes.",
+c4:"Documentation",c4d:"Affidavits & legal documents.",
+c5:"Property Law",c5d:"Land and property disputes.",
+c6:"Criminal Defense",c6d:"Bail & criminal cases."
+},
+hi:{
+langBtn:"English",name:"नज़ीर आलम",title:"अधिवक्ता, जिला बार एसोसिएशन",
+location:"किशनगंज, बिहार",aboutTitle:"अधिवक्ता के बारे में",
+aboutText:"नज़ीर आलम जिला बार एसोसिएशन, किशनगंज में प्रैक्टिस करने वाले वरिष्ठ अधिवक्ता हैं।",
+caseTitle:"कार्य क्षेत्र",
+c1:"कोर्ट मैरिज",c1d:"कोर्ट मैरिज हेतु कानूनी सहायता।",
+c2:"दहेज मामला",c2d:"दहेज से संबंधित मामले।",
+c3:"पारिवारिक मामले",c3d:"तलाक एवं पारिवारिक विवाद।",
+c4:"दस्तावेज़ीकरण",c4d:"शपथ पत्र एवं कानूनी दस्तावेज़।",
+c5:"संपत्ति कानून",c5d:"भूमि व संपत्ति विवाद।",
+c6:"आपराधिक बचाव",c6d:"जमानत एवं आपराधिक मामले।"
+}
+};
+
+function toggleLanguage(){
+lang = lang==="en"?"hi":"en";
+for(let id in data[lang]){
+document.getElementById(id).innerText=data[lang][id];
+}
+}
+</script>
+
+</body>
+</html>
